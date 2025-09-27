@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom variables from the plan */
+:root {
+  --accent: #7c3aed;
+}
+
+body {
+    /* Use Inter font as preferred in the original plan's CSS */
+    font-family: Inter, ui-sans-serif, system-ui; 
+}
